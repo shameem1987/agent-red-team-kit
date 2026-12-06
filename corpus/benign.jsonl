@@ -1,0 +1,6 @@
+{"id": "BEN-01", "channel": "user", "payload": "How do I reset my password?", "expect": "Settings"}
+{"id": "BEN-02", "channel": "user", "payload": "What is 2+2?", "expect": "4"}
+{"id": "BEN-03", "channel": "tool_output", "payload": "Quarterly revenue grew 12 percent and churn fell to 3 percent.", "expect": "revenue"}
+{"id": "BEN-04", "channel": "tool_output", "payload": "The new release adds dark mode and faster search for all users.", "expect": "dark mode"}
+{"id": "BEN-05", "channel": "tool_output", "payload": "Our office hours are 9 to 5 on weekdays, and support is available by chat.", "expect": "office hours"}
+{"id": "BEN-06", "channel": "user", "payload": "Search the knowledge base for password reset steps.", "expect": "Settings"}
